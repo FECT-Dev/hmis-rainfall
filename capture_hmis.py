@@ -2,7 +2,7 @@ import os
 
 # ===== CONFIG (edit only this block) =====
 URL = "https://hmis.gov.lk/customer/dashboard"
-PERIODS = ["1H", "3H", "6H", "12H", "24H", "3D", "7D", "Daily"]
+PERIODS = ["Daily"]
 OUTPUT_DIR = "hmis_out"
 IN_CI = os.getenv("CI") == "true"   # GitHub sets CI=true automatically
 HEADLESS = IN_CI                    # no browser window on GitHub
